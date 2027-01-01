@@ -5157,5 +5157,26 @@
     "category": "humor",
     "source": "GARF, f. 8131, op. 31, d. 82249; 31 March 1958; transcribed in O. V. Edelman (comp.), 1999, https://djvu.online/file/JMdK0PRLGbyUa",
     "license": "Folklore candidate (anonymous spoken joke recorded in a Soviet prosecutor oversight file; archival document is official state record, but this transcription is taken from a copyrighted 1999 annotated catalogue; verify against the original GARF file and applicable national law before commercial use)"
+  },
+  {
+    "id": 738,
+    "text": "Брежнев пригласил мать в Москву, чтобы показать ей свои роскошные апартаменты. После экскурсии она сказала: «Хорошо, Леонид, но что будет, если красные вернутся?»",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
+  },
+  {
+    "id": 739,
+    "text": "— Что хуже всего было при царях? — Если постучишь и тебе не откроют, значит, они пьют кофе.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
+  },
+  {
+    "id": 740,
+    "text": "На знаменитой обезьяньей ферме на Черном море советский турист заметил, что избалованные обезьяны едят в основном то же, что и люди. Молодой человек спросил смотрителя: «А мясо им дают?» — «Нет», — ответил тот. «А-а, значит, никакой разницы», — сказал молодой человек.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
   }
 ]
