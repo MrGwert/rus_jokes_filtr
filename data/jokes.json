@@ -4674,5 +4674,33 @@
     "category": "humor",
     "source": "https://djvu.online/file/61rjNwsVzcjMq",
     "license": "Folklore candidate (anonymous oral joke recorded by S. Tiktin from 1956 onward; compilation copyright excluded; verify applicable national law)"
+  },
+  {
+    "id": 669,
+    "text": "— Возможно ли, чтобы лошадь проскакала из Ленинграда в Москву? — Теоретически да, но практически нет: по дороге её съедят.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf#page=17",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
+  },
+  {
+    "id": 670,
+    "text": "Если кто-нибудь дышит на вас запахом лука, значит, он живёт не по средствам.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf#page=17",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
+  },
+  {
+    "id": 671,
+    "text": "— Что длиной в пятьдесят метров и ест капусту? — Очередь у мясного магазина.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf#page=17",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
+  },
+  {
+    "id": 672,
+    "text": "— Чем нейтронная бомба отличается от других бомб? — Если сбросить её на Москву, все здания останутся стоять. Всё останется как прежде, только очередей не будет.",
+    "category": "humor",
+    "source": "https://www.cia.gov/readingroom/docs/CIA-RDP08S01350R000602150001-3.pdf#page=17",
+    "license": "U.S. Government Work (CIA report, 1979; public domain in the United States); Russian rendering prepared for this dataset from the English translation; translation rights and territorial status require review"
   }
 ]
