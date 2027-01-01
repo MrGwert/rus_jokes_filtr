@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "id": 1,
+    "text": "Авось небось родной братъ.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 2,
+    "text": "Авось попадетъ, что заяцъ въ тенято.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 3,
+    "text": "Авось хоть брось.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 4,
+    "text": "Азбука къ мудрости ступенька.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 5,
+    "text": "Азбука латине не пиво въ братинѣ.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 6,
+    "text": "Азбуку учить, во всю избу кричать.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 7,
+    "text": "Аминь, а головой въ овинъ.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 8,
+    "text": "Аминь, да не ходи одинъ.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 9,
+    "text": "Ангелъ съ неба, что не просить хлѣба.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 10,
+    "text": "Ангелъ въ правдѣ помогаетъ, а бѣсъ лжею подстрекает.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  },
+  {
+    "id": 11,
+    "text": "Анна не всякому манна, не укусить ее стать.",
+    "category": "wisdom",
+    "source": "https://biblio.imli.ru/images/abook/folklor/Snegirev_N._I._Russkie_narodnye_poslovitcy_i_pritchi._1848.pdf#page=1",
+    "license": "Public Domain (original work, 1848)"
+  }
+]
