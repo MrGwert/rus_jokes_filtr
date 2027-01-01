@@ -1489,5 +1489,768 @@
     "category": "wisdom",
     "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Одиночество",
     "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 214,
+    "text": "Скучен день до вечера, коли делать нечего.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 215,
+    "text": "Не работа сушит, а забота.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 216,
+    "text": "Не то забота, что много работы, а то забота, как ее нет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 217,
+    "text": "Мешай дело с бездельем, проживешь век с весельем (или: с ума не сойдешь).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 218,
+    "text": "Шевелись, работай — ночь будет короче (т. е. хорошо уснешь).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 219,
+    "text": "Работать — день коротать; отдыхать — ночь избывать.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 220,
+    "text": "Моты мотать — дни коротать (т. е. от безделья).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 221,
+    "text": "Праздность — мать пороков (переводная).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 222,
+    "text": "Богу молись, крепись да за соху держись!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 223,
+    "text": "С молитвой в устах, с работой в руках.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 224,
+    "text": "Трудовая денежка всегда крепка.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 225,
+    "text": "Трудовая денежка плотно лежит, чужая ребром торчит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 226,
+    "text": "Трудовая (праведная) денежка до веку живет (кормит, служит).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 227,
+    "text": "Горька работа, да хлеб сладок.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 228,
+    "text": "Сладкая ежа не придет лежа.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 229,
+    "text": "Вертя пришло, да вертя и пошло. Как пришло, так и ушло.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 230,
+    "text": "С ветру пришло, на ветер и пошло.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 231,
+    "text": "Легко добыто, легко и прожито. Легко пришло, легко и ушло.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 232,
+    "text": "Даровой рубль дешев, наживной дорог.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 233,
+    "text": "Чай ты устал, на мне сидя?",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 234,
+    "text": "Сперва ты меня повози, а там я на тебе поезжу.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 235,
+    "text": "Сама себя раба бьет, что (коли) не чисто жнет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 236,
+    "text": "Хлеб всему голова. Ржаной хлеб всему голова.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 237,
+    "text": "Хлебом сыты, хлебом (т. е. вином) и пьяны.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 238,
+    "text": "Хлебушка калачу дедушка (ржаной пшеничному).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 239,
+    "text": "Хлеб хлебу брат (о хлебосольстве).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 240,
+    "text": "Хлеб-соль не бранится (не бранит). Боронись хлебом-солью.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 241,
+    "text": "От хлеба-соли не отказываются.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 242,
+    "text": "Хлеб-соль заемное (взаимное, отплатное) дело.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 243,
+    "text": "Хлеб-соль платежом красна. Хлеба б те в брюхо (шуточ.).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 244,
+    "text": "Всякая погудка ко хлебу годна.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 245,
+    "text": "В застолье скажешь, что знаешь (т. е. говори все).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 246,
+    "text": "Не за хлебом-солью сказано (дурное слово).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 247,
+    "text": "За обедом соловей, а после обеда воробей.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 248,
+    "text": "На троих приспело, а четвертый сыт.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 249,
+    "text": "Спорынья в квашню! (Ответ: сто рублей в мошну!)",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 250,
+    "text": "Добра пора — пора вон из стола.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 251,
+    "text": "Не для Иисуса, ради хлеба куса (делается то и то).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 252,
+    "text": "Только ангелы с неба не просят хлеба.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 253,
+    "text": "На всякую душу (на долю всякого) Бог зарождает.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 254,
+    "text": "Родись человек — и краюшка хлеба готова.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Пища",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 255,
+    "text": "Куда Господь Бог несет?",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 256,
+    "text": "Попостись, помолись, да и в путь соберись!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 257,
+    "text": "Призывай Бога на помощь, а св. Николу в путь!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 258,
+    "text": "Дома рука и нога спит, в дороге и головушка не дремли.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 259,
+    "text": "Домашняя дума в дорогу не годится.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 260,
+    "text": "Дорожному Бог простит. Путнику посты разрешены.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 261,
+    "text": "Избным теплом недалеко уедешь.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 262,
+    "text": "Ночлега с собой не возят.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 263,
+    "text": "В дорогу идти — пятеры лапти сплести.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 264,
+    "text": "Хлеб в пути не тягость.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 265,
+    "text": "Едешь на день, а хлеба бери на неделю!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 266,
+    "text": "Не ходи в море без одежи; море удорожить.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 267,
+    "text": "Печка дрочит (нежит), а дорожка учит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 268,
+    "text": "Нож в пути товарищ. Топор дорогой товарищ.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 269,
+    "text": "В дороге и ворога назовешь родным отцом.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 270,
+    "text": "В дороге и родной отец товарищ.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 271,
+    "text": "В дороге и отец сыну товарищ.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 272,
+    "text": "Умный товарищ — половина дороги.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 273,
+    "text": "Одному ехать — и дорога долга.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 274,
+    "text": "Дорога — хоть кубарем ступай.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 275,
+    "text": "Ночь, как день; дорога, как скатерть — садись да катись!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 276,
+    "text": "Саночки самокаточки: садись да катись!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 277,
+    "text": "Что нукнешь, то и уедешь. Что хлестнешь (ударишь), то и уедешь.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 278,
+    "text": "Насколько убьешь (лошадь), настолько и уедешь.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 279,
+    "text": "Ни конному, ни пешему ни проходу, ни проезду.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 280,
+    "text": "Лошадь с ходой (или: иноходец) в пути не товарищ.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 281,
+    "text": "На воде ноги тонки (жидки).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 282,
+    "text": "Тихо не лихо, да гребля лиха.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Путь_—_Дорога",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 283,
+    "text": "Хлеб в пути не тягость. Запас мешку не порча.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 284,
+    "text": "Лишняя денежка карману не тяга.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 285,
+    "text": "Лишняя деньга не продерет кармана.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 286,
+    "text": "Подпор сена не сгноит. Подпора сена (корму) не просит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 287,
+    "text": "Зародом (скирдой) мыши не задавит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 288,
+    "text": "Паси сено не для зимы, для отзимка (или: позимка, т. е. для холодной, суровой весны).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 289,
+    "text": "Поезжай на неделю, а хлеба бери на две.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 290,
+    "text": "Едешь на день, бери хлеба на неделю.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 291,
+    "text": "Помни мост да перевоз (о мытах: бери про запас деньгу в путь).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 292,
+    "text": "Хлеб-соль да камень за пазухой носи.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Запас",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 293,
+    "text": "Ряда — не досада.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 294,
+    "text": "Уговорец — кормилец.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 295,
+    "text": "Договор (Уговор) лучше (дороже) денег.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 296,
+    "text": "Уговорец — родной братец всем делам.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 297,
+    "text": "Уговорец — делу родной братец.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 298,
+    "text": "Уговор — не спор. Уговорец — святое дело.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 299,
+    "text": "Условье — не присловье, а слово — ряд делу.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 300,
+    "text": "Поле-то с угородом, а слово-то с уговором.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 301,
+    "text": "Не уговорясь на берегу, не пускайся за реку!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Условие_—_Обман",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 302,
+    "text": "В своей семье всяк (отец, дядя) сам большой.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 303,
+    "text": "На своем пепелище и курица бьет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 304,
+    "text": "И в Польше нет хозяина больше.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 305,
+    "text": "Тишь да гладь, да божья благодать.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 306,
+    "text": "Тишь да крышь, мир да благодать божья.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 307,
+    "text": "Где мир да лад, там и божья благодать.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 308,
+    "text": "На что и клад, коли в семье лад.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 309,
+    "text": "Советно жить — время коротать.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 310,
+    "text": "Любовь да совет — так и нуждочки (и горя) нет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 311,
+    "text": "Вся семья вместе, так и душа на месте.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 312,
+    "text": "Приведи, Господи, со своим жить, с чужим не расстаться.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Семья_—_Родня",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 313,
+    "text": "О боже мой, боже! Всякий день то же: полдень приходит, надобно есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 314,
+    "text": "Худо жить тому, у кого ничего нет в дому.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 315,
+    "text": "Худо жить тому, кому послал Бог суму.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 316,
+    "text": "Худ талан, коли пуст карман.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 317,
+    "text": "Голодный поле перебежит, а наг — ни с места.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 318,
+    "text": "Худая честь (или: Что за честь), коли нечего есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 319,
+    "text": "И честь не в честь, коли нечего есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 320,
+    "text": "Не дорога́ и честь (т. е. почет), коли нечего есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 321,
+    "text": "Хлеб на стол, так и стол престол; а хлеба ни куска — так и стол доска.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 322,
+    "text": "Не́ в пору обед, как хлеба дома нет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Достаток_—_Убожество",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
   }
 ]
