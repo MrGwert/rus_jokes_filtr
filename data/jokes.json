@@ -3001,5 +3001,474 @@
     "category": "wisdom",
     "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Человек",
     "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 430,
+    "text": "Можно бы про это песню спеть, да чтоб кого по уху не задеть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Осторожность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 431,
+    "text": "Сказал бы словечко, да волк недалечко.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Осторожность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 432,
+    "text": "Сказал бы, да лишние бревна (или: мухи, т. е. люди) в избе есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Осторожность",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 433,
+    "text": "Будешь во времени́ — и нас вспомни!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 434,
+    "text": "Дай Бог сказать, да не солгать! Дай Бог память!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 435,
+    "text": "И старикам не в память. До отцовских памятей (давно).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 436,
+    "text": "Давно — не причина (не оправдание).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 437,
+    "text": "Он помнит еще царя Гороха (царя Мамая и всю кротость его).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 438,
+    "text": "Намотай себе это на ус! Намотай на ус кольцом!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 439,
+    "text": "Надо бы ему зады напомнить (или: протвердить).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 440,
+    "text": "Засеки (Заруби) на бирку (на нос).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 441,
+    "text": "Это надо в трубе мелком (угольком) записать.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 442,
+    "text": "Пиши на воде, на песке и пр.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 443,
+    "text": "Считать на умах (т. е. на память, не по счетам и не на бумаге).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 444,
+    "text": "Жив буду — не забуду. До веку помнить стану.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 445,
+    "text": "Раскинуть умом-разумом.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 446,
+    "text": "Помни своих, не забывай наших!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 447,
+    "text": "Добро помни, а зло забывай! Дружбу помни, а злобу забывай!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 448,
+    "text": "Кто старое вспомянет, тому глаз вон.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 449,
+    "text": "Тому тяжело, кто помнит зло.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 450,
+    "text": "Не поминай лихом, а добром — как хочешь!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Память_—_Помни",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 451,
+    "text": "Каков сан, таков и почет. По сану и почет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 452,
+    "text": "Кого почитают, того и величают.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 453,
+    "text": "Как кого обзывают, так и величают.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 454,
+    "text": "Честь чести на слово верит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 455,
+    "text": "Не богат, да славен: тот же барин.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 456,
+    "text": "Честному мужу честен и поклон.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 457,
+    "text": "Почтенный покупатель дороже денег.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 458,
+    "text": "Этот почет не денежкам в зачет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 459,
+    "text": "Честь честью, а дело делом. Честь по заслугам.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 460,
+    "text": "Простите на правдивом слове. Не взыщите на слове!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 461,
+    "text": "Не при вас будь сказано. Не обессудьте на слове.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 462,
+    "text": "С позволения сказать! Не по чести слово!",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 463,
+    "text": "По хозяину и собаке честь.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 464,
+    "text": "По посыльщику и посланцу (и гонцу) почет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 465,
+    "text": "Хоть с нуждой, а добился чести (т. е. натерпелся).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 466,
+    "text": "Весть принесешь, а чести не принесешь (о пожаловании).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 467,
+    "text": "Честь ум рождает, а бесчестье и последний отнимает.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 468,
+    "text": "За честь голова гинет. Честь головою оберегают.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 469,
+    "text": "Честь тверда, в слове стойка.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 470,
+    "text": "Больше почет, больше хлопот.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 471,
+    "text": "Велик почет не живет без хлопот.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Честь_—_Почет",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 472,
+    "text": "Где жить, тем и слыть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Родина",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 473,
+    "text": "В каком народе живешь, того и обычья держись.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Родина",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 474,
+    "text": "Счет дружбы не портит. Счет дружбе не помеха.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 475,
+    "text": "Друга на деньги не купишь.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 476,
+    "text": "Кто друг прямой, тот брат родной.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 477,
+    "text": "Друзья прямые — братья родные.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 478,
+    "text": "Деньги найдут друга; денежка найдет дружка.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 479,
+    "text": "Жалеть мешка — не видать (не завесть) дружка.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 480,
+    "text": "Пота дружба, пока нужда. Нужда сдружает.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 481,
+    "text": "Нужда сдружила, приволье раздружило.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 482,
+    "text": "Кому счастье дружит, тому и люди.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 483,
+    "text": "С другом знаться — не редьку есть (т. е. потчевать).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 484,
+    "text": "При пире (поре), при бражке — все дружки; при горе, кручине — нет никого.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 485,
+    "text": "На обеде все соседи; а пришла беда, они прочь, как вода.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 486,
+    "text": "Как при пире, при беседе — много друзей; как при горе, при кручине — нет никого.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 487,
+    "text": "Скатерть со стола — и дружба сплыла.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 488,
+    "text": "Есть брага да пирожки, так есть и други (и дружки).",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 489,
+    "text": "Много друзей, коли денежки есть.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 490,
+    "text": "На пиру много друзей. У пива, у бражки все дружки.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 491,
+    "text": "Хлеба нет — друзей и не бывало.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Друг_—_Недруг",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 492,
+    "text": "Чу! — здесь русским духом пахнет.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Русь_—_Родина",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 493,
+    "text": "Русский Бог велик. Русским Богом да русским царем святорусская земля стоит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Русь_—_Родина",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 494,
+    "text": "Время красит, а безвремянье чернит.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Радость_—_Горе",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 495,
+    "text": "Временем в красне, порою в черне.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Радость_—_Горе",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
+  },
+  {
+    "id": 496,
+    "text": "От радости кудри вьются, в печали секутся.",
+    "category": "wisdom",
+    "source": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Радость_—_Горе",
+    "license": "CC BY-SA 4.0 (Wikisource transcription; original Dahl 1862 work Public Domain)"
   }
 ]
